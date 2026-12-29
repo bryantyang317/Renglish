@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <title>單字拼讀小學堂</title>
-<meta name="claude:search" content="英文單字拼讀練習 App，給剛學自然發音的小學生。選 3、4 或 5 個字母的單字，每個單字有插圖，點字母或字母組合聽發音，從單音一行一行拼成整個單字，也可以聽發音填空拼字。學院風的格紋、徽章與貓頭鷹老師。Phonics blending and spelling practice, CVC words, flash cards.">
+<meta name="claude:search" content="英文單字拼讀練習 App，給剛學自然發音的小學生，主頁分成學習、測驗、複習。測驗隨機出 10 或 20 題並記錄分數與時間，答錯的字會進入複習。選 3、4 或 5 個字母的單字，每個單字有插圖，點字母或字母組合聽發音，從單音一行一行拼成整個單字，也可以聽發音填空拼字。學院風的格紋、徽章與貓頭鷹老師。Phonics blending and spelling practice, CVC words, flash cards.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#2c3f7a">
@@ -92,11 +92,44 @@ dialog::backdrop{background:#10172ea8}
 @media(min-width:760px) and (min-height:700px){.pic{width:150px;height:140px;padding:10px;font-size:64px}.info p{font-size:30px}.page{padding:22px 26px}#bank .t{width:72px;height:72px;font-size:40px}}
 @media(max-width:360px){h1{font-size:20px;padding-inline:12px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+h2{font-weight:400;font-size:18px;margin:16px 0 0;line-height:1.3}.page>h2:first-child{margin-top:0}
+.hb{min-height:44px;padding:0 14px;background:#fffdf8;color:#22305c;border-radius:12px;white-space:nowrap;display:flex;align-items:center;gap:6px}.hb svg.i{width:21px;height:21px}
+#clock{margin-left:auto;font:700 21px Andika,sans-serif;background:#22305c;color:#fff;border-radius:12px;padding:8px 14px;line-height:1.3;font-variant-numeric:tabular-nums}
+header.pad{padding-bottom:12px}
+.big button{min-height:52px;flex:1;font-size:17px;padding:0 8px;white-space:nowrap}
+.cta{width:100%;min-height:64px;border-radius:18px;background:var(--gold);color:#22305c;font-size:21px;box-shadow:0 4px 0 #c98e09;margin-top:22px;flex:none}.cta:active{transform:translateY(3px);box-shadow:none}
+#vhome{flex:1;display:grid;gap:14px;grid-template-rows:auto repeat(3,minmax(116px,1fr))}
+.hi{display:flex;align-items:center;gap:12px}.hi svg{width:86px;flex:none}.hi p{margin:0;background:var(--card);border-radius:18px;padding:12px 16px;font-size:18px;flex:1}
+.go3{position:relative;border-radius:24px;color:#fff;background:var(--navy);box-shadow:0 5px 0 #1b2a57;display:flex;align-items:center;gap:18px;padding:16px 24px;text-align:left}
+.go3::after{content:"";position:absolute;inset:7px;border:2px dashed #ffffff8c;border-radius:18px;pointer-events:none}
+.go3:active{transform:translateY(4px);box-shadow:none}
+.go3 svg{width:84px;flex:none}.go3 b{display:block;font-weight:400;font-size:32px;line-height:1.15}.go3 span span{font-size:16px}
+.go3.r{background:var(--red);box-shadow:0 5px 0 #961c35}.go3.y{background:var(--gold);color:#22305c;box-shadow:0 5px 0 #c98e09}.go3.y::after{border-color:#22305c70}
+@media(min-width:760px){#vhome{grid-template-columns:repeat(3,1fr);grid-template-rows:auto minmax(260px,420px);align-content:center}.hi{grid-column:1/-1}.hi svg{width:120px}.hi p{flex:0 1 auto;font-size:21px}.go3{flex-direction:column;justify-content:center;text-align:center}.go3 svg{width:120px}}
+#rec p{margin:8px 0 0}#rec div{display:grid;grid-template-columns:4.4em 1fr auto;gap:2px 12px;align-items:center;padding:10px 2px;border-bottom:2px solid var(--line)}
+#rec b{font:700 25px/1.1 Andika,sans-serif;color:light-dark(#b01c39,#ffc83d)}#rec small{font-size:14px;display:block}#rec time{font-size:15px;text-align:right}
+.score{align-self:center;position:relative;text-align:center;color:light-dark(#b01c39,#ff9fae);padding:20px 40px 16px;margin:4px 0 8px}
+.score b{display:block;font:700 84px/1 Andika,sans-serif}.score::after{content:"";position:absolute;inset:0;border:5px solid currentColor;border-radius:52% 48% 55% 45%/60% 52% 48% 40%;transform:rotate(-4deg)}
+.sum{text-align:center;font-size:18px;margin:8px 0}
+.miss{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px;margin-top:10px}
+.miss button{background:var(--soft);border-radius:14px;padding:8px 4px;line-height:1.2;font-size:14px}.miss img{display:block;width:60px;height:54px;object-fit:contain;margin:0 auto 4px;background:#fff;border-radius:10px;padding:4px}.miss b{display:block;font:700 20px/1.2 Andika,sans-serif}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto;padding-top:18px}.two button{min-height:56px;border-radius:16px;background:var(--soft)}.two .p{background:var(--gold);color:#22305c}
+#xbar{grid-template-columns:1fr 1.3fr}#xok:disabled{background:var(--soft);color:var(--ink);box-shadow:none;opacity:.75;cursor:default}
+#slots.no>*{border:3px solid transparent}#slots.no>.w{background:var(--red);color:#fff}#slots.no>.k{background:var(--gold);color:#22305c}
+#ask{margin:auto;width:min(340px,88vw);border-radius:22px;padding:22px}#ask h2{margin:0;font-size:21px}#ask p{margin:8px 0 18px}#ask div{display:grid;gap:10px}#ask button{min-height:52px;border-radius:14px;background:var(--soft)}#stay{background:var(--gold)!important;color:#22305c}
 </style></head><body>
 <div id="app">
-<header><div class="top"><h1>單字拼讀小學堂</h1><button id="open">選單字</button></div>
+<header><div class="top"><button id="home" class="hb"><svg class="i" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M6 9v11h12V9"/></svg><span id="homel">主頁</span></button><h1 id="title">單字拼讀小學堂</h1><button id="open" class="hb">選單字</button><span id="clock" role="timer" aria-label="已用時間"></span></div>
 <div class="tabs" id="tabs" role="group" aria-label="單字的字母數"></div></header>
 <main>
+<section id="vhome" hidden></section>
+<section class="page" id="vsetup" hidden>
+<h2>考幾個字母的單字</h2><div class="n big" id="xl" role="group" aria-label="考哪些單字"></div>
+<h2>考幾題</h2><div class="n big" id="xn" role="group" aria-label="考幾題"></div>
+<h2>每題空幾格</h2><div class="n big" id="xb" role="group" aria-label="每題空幾格"></div>
+<button class="cta" id="begin">開始測驗</button>
+<h2>測驗紀錄</h2><div id="rec"></div></section>
+<section class="page" id="vresult" hidden></section>
 <div class="mode" id="mode" role="group" aria-label="練習方式"><button data-m="read">看字拼讀</button><button data-m="quiz">聽音填空</button></div>
 <section class="page" id="read"><div class="info" id="info"></div><div id="rows"></div></section>
 <section class="page" id="quiz" hidden>
@@ -106,10 +139,12 @@ dialog::backdrop{background:#10172ea8}
 <div id="slots"></div><div id="bank"></div>
 <div class="n" style="justify-content:center"><button id="split">分開唸給我聽</button><button id="showhint">看提示</button></div>
 </section>
-<div class="bar"><button id="prev" aria-label="上一個單字"><svg class="i" viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
+<div class="bar" id="lbar"><button id="prev" aria-label="上一個單字"><svg class="i" viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
 <button class="go" id="go"><svg class="i" viewBox="0 0 24 24"><path d="M4 9v6h4l6 5V4L8 9zM18 8.500a5 5 0 010 7"/></svg><span id="gol"></span></button>
 <button id="next" aria-label="下一個單字"><svg class="i" viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button></div>
+<div class="bar" id="xbar" hidden><button id="xhear"><svg class="i" viewBox="0 0 24 24"><path d="M4 9v6h4l6 5V4L8 9zM18 8.500a5 5 0 010 7"/></svg>再聽一次</button><button class="go" id="xok"></button></div>
 </main></div>
+<dialog id="ask" aria-labelledby="askt"><h2 id="askt">還沒考完，要離開嗎？</h2><p>現在離開，這次測驗不會留下紀錄。</p><div><button id="stay">繼續考試</button><button id="quit">離開</button></div></dialog>
 <dialog id="dlg" aria-labelledby="dt"><div class="dh"><h2 id="dt"></h2><button id="close">關閉</button></div><div id="list"></div><p class="cr">部分插圖來自 <a href="https://mulberrysymbols.org">Mulberry Symbols</a>，© Steve Lee，<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>，經裁切與轉檔。</p></dialog>
 <div id="off" role="status" hidden>下載完成，沒有網路也能用了。</div>
 <script>
@@ -280,13 +315,17 @@ const WORDS=[
 // 圖片在 pics.json（每行 [單字, webp 的 base64]），載入後放進 PICS；沒有圖的字改用 em 的表情符號
 const PICS={};
 // 填空時不可當干擾選項的字母（會拼出同音字）
-const AVOID={sun:'o',blue:'w',read:'e',rain:'e',beach:'e'};
+const AVOID={sun:'o',blue:'w',read:'e',rain:'e',beach:'e',plane:'i',ball:'w',shoe:'o'};
 const $=i=>document.getElementById(i),KEY='pindu-v1',LV=[3,4,5];
 const STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6.600 7 .8-5.200 4.800 1.500 7L12 17.600 5.700 21.200l1.500-7L2 9.400l7-.8z" fill="#ffc83d" stroke="#c98e09" stroke-width="1.500" stroke-linejoin="round"/></svg>';
-let S={lv:3,at:{3:0,4:0,5:0},mode:'read',nb:1,stars:{}},Q=null,order=[],hinted=false;
+let S={lv:3,at:{3:0,4:0,5:0},mode:'read',nb:1,stars:{},rec:[],rev:{},ex:{lv:3,n:10,nb:'rand'}},Q=null,order=[],hinted=false,V='home',X=null;
+// S.rec 測驗紀錄 [{d 時間, lv, n 題數, ok 答對, ms}]；S.rev 複習清單 {單字: 已在複習答對幾次}
+// V 目前畫面 home/learn/setup/quiz/result；X 進行中的測驗或複習 {kind, words, i, ok:[], bad:[], gone:[], ms}
+const NEED=2; // 複習要答對幾次才移除
+const find=w=>WORDS.find(x=>x.w===w);
 try{const o=JSON.parse(localStorage.getItem(KEY));if(o)S={...S,...o}}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
-const list=()=>WORDS.filter(x=>x.lv===S.lv),cur=()=>list()[S.at[S.lv]]||list()[0];
+const list=()=>WORDS.filter(x=>x.lv===S.lv),cur=()=>X?find(X.words[X.i]):list()[S.at[S.lv]]||list()[0];
 const shuf=a=>{for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 
 /* ---------- 聲音 ---------- */
@@ -317,7 +356,7 @@ const singles=w=>w.g.filter(g=>g[1]).map(g=>({k:'.'+g[1],gap:260}));
 /* ---------- 看字拼讀 ---------- */
 let picsDone=false;
 async function loadPics(){try{for(const[k,b]of await(await fetch('pics.json')).json())PICS[k]=URL.createObjectURL(new Blob([Uint8Array.from(atob(b),c=>c.charCodeAt(0))],{type:'image/webp'}))}catch(e){console.error(e)}
-  picsDone=true;document.querySelectorAll('.pic').forEach(e=>e.outerHTML=card(cur()).split('<p>')[0])}
+  picsDone=true;if(V==='learn'||V==='quiz')document.querySelectorAll('#info .pic,#hint .pic').forEach(e=>e.outerHTML=card(cur()).split('<p>')[0]);if(V==='result')draw()}
 const card=w=>{const p=PICS[w.w];return(p||!picsDone?`<div class="pic">${p?`<img src="${p}" alt="">`:''}</div>`:w.em?`<div class="pic" aria-hidden="true">${w.em}</div>`:'')+`<p>${w.zh}</p>`};
 const letters=(w,s,e)=>w.g.slice(s,e).map((g,i)=>[...g[0]].map(c=>s+i===w.v?`<i>${c}</i>`:`<span>${c}</span>`).join('')).join('');
 function drawRead(){const w=cur(),L=w.g.map(g=>g[0].length),N=w.w.length;
@@ -332,39 +371,89 @@ function readAll(){const rs=[...$('rows').children].map(r=>[...r.querySelectorAl
   play(rs.flatMap((r,i)=>r.map((el,j)=>({k:el.dataset.k,el,gap:j<r.length-1?260:i<rs.length-1?620:0}))))}
 
 /* ---------- 聽音填空 ---------- */
-function newQuiz(){const w=cur(),n=w.w.length,nb=S.nb==='all'?n:Math.min(S.nb,n);
+function newQuiz(){const w=cur(),n=w.w.length,set=!X?S.nb:X.kind==='exam'?X.nb:'rand',nb=set==='all'?n:set==='rand'?1+(Math.random()*(n>3?3:2)|0):Math.min(set,n);
   const holes=shuf([...Array(n).keys()]).slice(0,nb).sort((a,b)=>a-b),need=holes.map(i=>w.w[i]),vow='aeiou';
   const no=(AVOID[w.w]||''),more=[];
   const pool=[...need.flatMap(c=>vow.includes(c)?shuf([...vow]).slice(0,2):[({b:'d',d:'b',p:'b',m:'n',n:'m',f:'v',v:'f',g:'k',c:'s',t:'d',s:'z',l:'r',r:'l'})[c]||'t']),...shuf([...'bcdfghklmnprstwaeiou'])];
   for(const c of pool)if(more.length<Math.max(6,nb+3)-nb&&!need.includes(c)&&!more.includes(c)&&!no.includes(c))more.push(c);
-  Q={w:w.w,holes,put:Array(nb).fill(null),bank:shuf([...need,...more]),done:false};hinted=false;msg('仔細聽，把少掉的字母補上去。');drawQuiz()}
+  Q={w:w.w,holes,put:Array(nb).fill(null),bank:shuf([...need,...more]),done:false};hinted=false;msg(X&&X.kind==='review'?`仔細聽。這個字還要答對 ${NEED-(S.rev[w.w]||0)} 次。`:'仔細聽，把少掉的字母補上去。');drawQuiz()}
 const msg=t=>$('msg').textContent=t;
 function drawQuiz(bad=[]){const w=cur(),nx=Q.put.indexOf(null);
-  $('slots').className=Q.done?'ok':'';$('slots').style.gridTemplateColumns=`repeat(${w.w.length},minmax(0,1fr))`;
-  $('slots').innerHTML=[...w.w].map((c,i)=>{const h=Q.holes.indexOf(i);if(h<0||Q.done)return`<span>${c}</span>`;const p=Q.put[h];
+  $('slots').className=Q.done?Q.miss?'no':'ok':'';$('slots').style.gridTemplateColumns=`repeat(${w.w.length},minmax(0,1fr))`;
+  $('slots').innerHTML=[...w.w].map((c,i)=>{const h=Q.holes.indexOf(i);if(h<0||Q.done)return`<span class="${Q.miss&&h>=0?Q.miss.includes(h)?'w':'k':''}">${c}</span>`;const p=Q.put[h];
     return`<button class="s ${p!==null?'f':h===nx?'next':''} ${bad.includes(h)?'bad':''}" data-h="${h}" aria-label="第 ${i+1} 個字母${p!==null?' '+Q.bank[p]:' 空格'}">${p!==null?Q.bank[p]:''}</button>`}).join('');
   $('bank').innerHTML=Q.bank.map((c,i)=>`<button class="t" data-b="${i}" ${Q.put.includes(i)||Q.done?'disabled':''}>${c}</button>`).join('');
-  $('bank').hidden=Q.done;$('split').parentNode.hidden=Q.done;$('hint').hidden=!(hinted||Q.done);$('hint').innerHTML=card(w)+(Q.done?`<span class="star">${STAR}</span>`:'');
-  $('showhint').hidden=hinted||Q.done}
+  $('bank').hidden=Q.done;$('split').parentNode.hidden=Q.done;$('hint').hidden=!(hinted||Q.done);$('hint').innerHTML=card(w)+(Q.done&&!Q.miss?`<span class="star">${STAR}</span>`:'');
+  $('showhint').hidden=hinted||Q.done||!!X;$('split').hidden=!!X&&X.kind==='exam';$('nb').hidden=!!X;
+  if(X){$('title').textContent=`第 ${X.i+1} / ${X.words.length} 題`;$('xok').disabled=!Q.done&&Q.put.includes(null);$('xok').textContent=!Q.done?'確定':X.i+1<X.words.length?'下一題':X.kind==='exam'?'看成績':'看結果'}}
 let busy=false;
-function put(i){if(Q.done||busy||Q.put.includes(i))return;const h=Q.put.indexOf(null);if(h<0)return;Q.put[h]=i;drawQuiz();if(!Q.put.includes(null))check()}
+function put(i){if(Q.done||busy||Q.put.includes(i))return;const h=Q.put.indexOf(null);if(h<0)return;Q.put[h]=i;drawQuiz();if(!X&&!Q.put.includes(null))check()}
 async function check(){const w=cur(),q=Q,bad=Q.holes.map((p,h)=>Q.bank[Q.put[h]]===w.w[p]?-1:h).filter(h=>h>=0);
   if(!bad.length){Q.done=true;S.stars[w.w]=1;save();msg('答對了！得到一顆星星。');drawQuiz();play([...singles(w),{k:whole(w)}]);return}
+  if(!(w.w in S.rev)){S.rev[w.w]=0;save()}
   busy=true;msg(bad.length===Q.holes.length?'再聽一次，換個字母試試看。':'很接近了！紅色的字母再想想。');drawQuiz(bad);play([{k:whole(w)}]);
   await wait(900);busy=false;if(q!==Q)return;bad.forEach(h=>Q.put[h]=null);drawQuiz()}
 $('bank').onclick=e=>{const b=e.target.closest('[data-b]');if(b)put(+b.dataset.b)};
-$('slots').onclick=e=>{const b=e.target.closest('[data-h]');if(b&&!busy){Q.put[b.dataset.h]=null;drawQuiz()}};
+$('slots').onclick=e=>{const b=e.target.closest('[data-h]');if(b&&!busy&&!Q.done){Q.put[b.dataset.h]=null;drawQuiz()}};
+$('xhear').onclick=()=>sayWord();
 $('split').onclick=()=>play(singles(cur()));
 $('showhint').onclick=()=>{hinted=true;drawQuiz()};
 $('nb').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.nb=b.dataset.n==='all'?'all':+b.dataset.n;save();draw(true);sayWord()};
 const sayWord=()=>play([{k:whole(cur())}]);
 
+/* ---------- 測驗與複習 ---------- */
+const mmss=ms=>{const t=Math.round(ms/1000);return`${t/60|0}:${String(t%60).padStart(2,'0')}`},zhTime=ms=>{const t=Math.round(ms/1000),m=t/60|0;return(m?m+' 分 ':'')+t%60+' 秒'};
+const scope=l=>l==='mix'?'3、4、5 個字母混合':l+' 個字母',pts=r=>Math.round(r.ok/r.n*100);
+let last=0;setInterval(()=>{const n=Date.now();if(X&&X.kind==='exam'&&V==='quiz'&&!document.hidden&&!$('ask').open){X.ms+=Math.min(n-last,1000);$('clock').textContent=mmss(X.ms)}last=n},250); // 畫面在背景時不計時
+function begin(kind,words){X={kind,words,i:0,ok:[],bad:[],gone:[],ms:0,nb:S.ex.nb,lv:S.ex.lv};last=Date.now();$('clock').textContent='0:00';busy=false;stop();newQuiz();go('quiz');sayWord()}
+const beginExam=()=>begin('exam',shuf(WORDS.filter(w=>S.ex.lv==='mix'||w.lv===S.ex.lv).map(w=>w.w)).slice(0,S.ex.n));
+const beginReview=()=>begin('review',shuf(Object.keys(S.rev).filter(find)));
+$('xok').onclick=()=>{if(!X||!Q)return;if(!Q.done)return Q.put.includes(null)?0:answer();
+  if(X.i+1<X.words.length){X.i++;newQuiz();scrollTo(0,0);sayWord()}else finish()};
+function answer(){const w=cur(),bad=Q.holes.map((p,h)=>Q.bank[Q.put[h]]===w.w[p]?-1:h).filter(h=>h>=0);Q.done=true;
+  if(bad.length){Q.miss=bad;X.bad.push(w.w);msg(`差一點，正確的拼法是 ${w.w}。`)}else{X.ok.push(w.w);msg('答對了！')}
+  if(X.kind==='review'&&!bad.length){S.stars[w.w]=1;S.rev[w.w]=(S.rev[w.w]||0)+1;if(S.rev[w.w]>=NEED){delete S.rev[w.w];X.gone.push(w.w);msg('答對 2 次了，這個字從複習畢業！')}else msg('答對了！下次再答對 1 次就畢業。');save()}
+  drawQuiz();play(bad.length?[...singles(w),{k:whole(w)}]:[{k:whole(w)}])}
+function finish(){stop();const x=X; // 測驗考完才寫入紀錄、星星與複習清單
+  if(x.kind==='exam'){S.rec.unshift({d:Date.now(),lv:x.lv,n:x.words.length,ok:x.ok.length,ms:x.ms});S.rec.length=Math.min(S.rec.length,200);
+    x.ok.forEach(w=>S.stars[w]=1);x.bad.forEach(w=>{if(!(w in S.rev))S.rev[w]=0});save()}
+  go('result')}
+function drawResult(){const x=X,ex=x.kind==='exam',left=Object.keys(S.rev).length;$('title').textContent=ex?'測驗成績':'複習結果';
+  $('vresult').innerHTML=(ex?`<div class="score"><b>${Math.round(x.ok.length/x.words.length*100)}</b>分</div><p class="sum">${x.words.length} 題答對 ${x.ok.length} 題，用了 ${zhTime(x.ms)}</p>`
+   :`<div class="score"><b>${x.ok.length}</b>題答對</div><p class="sum">${x.gone.length?`${x.gone.length} 個字畢業了，`:''}${left?`還有 ${left} 個字要複習`:'複習清單清空了，太棒了！'}</p>`)
+   +(x.bad.length?`<h2>${ex?'答錯的字已放進複習，點一下可以聽':'再聽聽看這些字'}</h2><div class="miss">${x.bad.map(k=>{const w=find(k);return`<button data-k="${whole(w)}">${PICS[k]?`<img src="${PICS[k]}" alt="">`:''}<b>${k}</b>${w.zh}</button>`}).join('')}</div>`:ex?'<p class="sum">全部答對，太厲害了！</p>':'')
+   +`<div class="two">${ex?`<button data-a="exam">再考一次</button>${left?'<button class="p" data-a="review">去複習</button>':'<button class="p" data-a="home">回主頁</button>'}`:`${left?'<button data-a="review">再複習一輪</button>':'<button data-a="setup">去測驗</button>'}<button class="p" data-a="home">回主頁</button>`}</div>`}
+$('vresult').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.k)play([{k:b.dataset.k,el:b}]);else({exam:beginExam,review:beginReview,home:()=>go('home'),setup:()=>go('setup')})[b.dataset.a]()};
+function drawSetup(){const E=S.ex,opt=(id,k,o)=>$(id).innerHTML=o.map(([v,t])=>`<button data-k="${k}" data-v="${v}" aria-pressed="${String(E[k])===String(v)}">${t}</button>`).join('');
+  opt('xl','lv',[[3,'3 個'],[4,'4 個'],[5,'5 個'],['mix','混合']]);opt('xn','n',[[10,'10 題'],[20,'20 題']]);opt('xb','nb',[['rand','隨機'],[1,'1 格'],[2,'2 格'],['all','全部']]);
+  $('rec').innerHTML=S.rec.map(r=>{const d=new Date(r.d);return`<div><b>${pts(r)}</b><span>${scope(r.lv)}<small>${r.n} 題答對 ${r.ok} 題</small></span><time>${zhTime(r.ms)}<small>${d.getMonth()+1}/${d.getDate()} ${d.getHours()}:${String(d.getMinutes()).padStart(2,'0')}</small></time></div>`}).join('')||'<p>還沒有紀錄。考完一次，分數和時間就會出現在這裡。</p>'}
+$('vsetup').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;const v=b.dataset.v;S.ex[b.dataset.k]=isNaN(v)?v:+v;save();drawSetup()};
+$('begin').onclick=beginExam;
+
+/* ---------- 主頁 ---------- */
+const ICON={learn:'<svg viewBox="0 0 90 80" aria-hidden="true"><path d="M45 18C34 8 18 7 5 11v56c13-4 29-3 40 7 11-10 27-11 40-7V11C72 7 56 8 45 18z" fill="#cf2f4c"/><path d="M45 16C35 7 21 6 10 9v51c12-3 25-2 35 7 10-9 23-10 35-7V9C69 6 55 7 45 16z" fill="#fffdf8"/><path d="M45 16v51" stroke="#c3cbe0" stroke-width="3"/><path d="M18 24q9-2 18 3M18 36q9-2 18 3M54 27q9-5 18-3M54 39q9-5 18-3" stroke="#2c3f7a" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M62 2h11v27l-5.500-5-5.500 5z" fill="#ffc83d"/></svg>',
+ exam:'<svg viewBox="0 0 90 80" aria-hidden="true"><path d="M14 4h48v72H14z" fill="#fffdf8"/><path d="M22 18h20M22 32h30M22 46h30M22 60h18" stroke="#c3cbe0" stroke-width="4" stroke-linecap="round"/><path d="M46 14l5 6 10-12" stroke="#cf2f4c" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M78 14l8 5-26 42-11 7 2-13z" fill="#ffc83d"/><path d="M78 14l8 5-4 6-8-5z" fill="#f58f9d"/><path d="M49 68l2-13 9 6z" fill="#f3d9b0"/><path d="M49 68l1-5 3 2z" fill="#22305c"/></svg>',
+ review:'<svg viewBox="0 0 90 80" aria-hidden="true"><path d="M16 5h54q6 0 6 6v58q0 6-6 6H16z" fill="#2c3f7a"/><path d="M24 12h45v56H24z" fill="#fffdf8"/><path d="M10 16h12M10 30h12M10 44h12M10 58h12" stroke="#8c5a3c" stroke-width="5" stroke-linecap="round"/><path d="M60 34a15 15 0 10 2 12" stroke="#cf2f4c" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M64 22v15H49z" fill="#cf2f4c"/></svg>'};
+function drawHome(){const st=WORDS.filter(w=>S.stars[w.w]).length,rv=Object.keys(S.rev).length,l=S.rec[0];$('title').textContent='單字拼讀小學堂';
+  const c=(v,k,t,d)=>`<button class="go3 ${k}" data-v="${v}">${ICON[v]}<span><b>${t}</b><span>${d}</span></span></button>`;
+  $('vhome').innerHTML=`<div class="hi">${document.querySelector('.say svg').outerHTML}<p>${rv?`有 ${rv} 個單字等你複習。`:'今天想做什麼呢？'}</p></div>`
+   +c('learn','','學習',`已拼對 ${st} / ${WORDS.length} 個單字`)+c('exam','r','測驗',l?`上次 ${pts(l)} 分，${zhTime(l.ms)}`:'聽發音，把單字拼出來')+c('review','y','複習',rv?`${rv} 個單字要複習`:'目前沒有要複習的單字')}
+$('vhome').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;const v=b.dataset.v;
+  if(v==='learn')go('learn');else if(v==='exam')go('setup');else if(Object.keys(S.rev).length)beginReview();else $('vhome').querySelector('.hi p').textContent='現在沒有要複習的單字。學習或測驗答錯的字會自動放進來。'};
+$('home').onclick=()=>{if(V==='quiz'&&X&&X.kind==='exam')$('ask').showModal();else go('home')};
+$('stay').onclick=()=>$('ask').close();$('quit').onclick=()=>{$('ask').close();go('home')};
+function go(v){V=v;if(v!=='quiz'&&v!=='result'){if(X||v==='home')Q=null;X=null}stop();busy=false;draw();scrollTo(0,0)}
+
 /* ---------- 共用 ---------- */
-function draw(fresh){
+function draw(fresh){const L=V==='learn',K=V==='quiz';
+  for(const[i,on]of Object.entries({vhome:V==='home',vsetup:V==='setup',vresult:V==='result',tabs:L,mode:L,open:L,home:V!=='home',lbar:L,xbar:K,clock:K&&X.kind==='exam',read:L&&S.mode==='read',quiz:K||L&&S.mode==='quiz'}))$(i).hidden=!on;
+  document.querySelector('header').className=L?'':'pad';$('homel').textContent=K&&X.kind==='exam'?'離開':'主頁';
+  if(V==='home')return drawHome();if(V==='setup'){$('title').textContent='測驗';return drawSetup()}if(V==='result')return drawResult();if(K)return drawQuiz();
+  $('title').textContent='學習';
   $('tabs').innerHTML=LV.map(n=>`<button data-l="${n}" aria-pressed="${n===S.lv}"><b>${n}</b>個字母</button>`).join('');
   document.querySelectorAll('#mode button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===S.mode));
   $('nb').innerHTML='<span>空幾格</span>'+[[1,'1 格'],[2,'2 格'],['all','全部']].map(([n,t])=>`<button data-n="${n}" aria-pressed="${n===S.nb}">${t}</button>`).join('');
-  $('read').hidden=S.mode!=='read';$('quiz').hidden=S.mode!=='quiz';if(raw)label();
+  if(raw)label();
   if(S.mode==='read')drawRead();else if(fresh||!Q||Q.w!==cur().w)newQuiz();else drawQuiz()}
 function step(d){const n=list().length;
   if(S.mode==='quiz'){ // 填空隨機出題，一輪內不重複
@@ -381,11 +470,11 @@ $('open').onclick=()=>{const L=list(),n=L.filter(w=>S.stars[w.w]).length;$('dt')
   $('list').innerHTML=L.map((w,i)=>`<button data-i="${i}" aria-current="${i===S.at[S.lv]}">${PICS[w.w]?`<img src="${PICS[w.w]}" alt="">`:''}<b>${w.w}</b>${w.zh}${S.stars[w.w]?STAR:''}</button>`).join('');$('dlg').showModal()};
 $('list').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.at[S.lv]=+b.dataset.i;busy=false;save();$('dlg').close();stop();draw(true);if(S.mode==='quiz')sayWord()};
 $('close').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
-addEventListener('keydown',e=>{if($('dlg').open||e.metaKey||e.ctrlKey||e.altKey)return;if(e.key==='ArrowRight')step(1);else if(e.key==='ArrowLeft')step(-1);
-  else if(S.mode==='quiz'&&/^[a-z]$/i.test(e.key)){const i=Q.bank.findIndex((c,j)=>c===e.key.toLowerCase()&&!Q.put.includes(j));if(i>=0)put(i)}});
-const hot=window.claude?.hot,start=d=>{if(d&&d.S){S=d.S;Q=d.Q;hinted=!!d.hinted;if(Q&&!Q.done&&!Q.put.includes(null))Q.put.fill(null)}
-  draw();if(Q&&S.mode==='quiz')msg(Q.done?'答對了！得到一顆星星。':'仔細聽，把少掉的字母補上去。');label('聲音載入中');load().catch(()=>{});loadPics()};
-hot?.snapshot?.(()=>({S,Q,hinted}));
+addEventListener('keydown',e=>{if($('dlg').open||$('ask').open||V!=='learn'&&V!=='quiz'||e.metaKey||e.ctrlKey||e.altKey)return;if(V==='learn'&&e.key==='ArrowRight')step(1);else if(V==='learn'&&e.key==='ArrowLeft')step(-1);
+  else if((X||S.mode==='quiz')&&/^[a-z]$/i.test(e.key)){const i=Q.bank.findIndex((c,j)=>c===e.key.toLowerCase()&&!Q.put.includes(j));if(i>=0)put(i)}});
+const hot=window.claude?.hot,start=d=>{if(d&&d.S){S={...S,...d.S};Q=d.Q;hinted=!!d.hinted;X=d.X||null;V=d.V||'home';if(Q&&!Q.done&&!Q.put.includes(null))Q.put.fill(null)}
+  draw();if(Q&&!X&&V==='learn'&&S.mode==='quiz')msg(Q.done?'答對了！得到一顆星星。':'仔細聽，把少掉的字母補上去。');label('聲音載入中');load().catch(()=>{});loadPics()};
+hot?.snapshot?.(()=>({S,Q,hinted,V,X}));
 hot?.ready?hot.ready(start):start(hot?.data);
 if('serviceWorker'in navigator){const first=!navigator.serviceWorker.controller;
   navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{if(first){$('off').hidden=false;setTimeout(()=>$('off').hidden=true,6000)}}).catch(e=>console.error(e))}
